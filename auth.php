@@ -38,7 +38,7 @@
           />
         </div>
         <div>
-          <label class="block text-sm font-medium text-gray-700">Password</label>
+          <label class="block text-sm font-medium text-gray-700">Password.</label>
           <input
             type="password"
             class="w-full px-4 py-2 border rounded-md"
